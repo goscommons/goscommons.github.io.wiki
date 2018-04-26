@@ -1,4 +1,4 @@
-**How to push your changes and make a pull request.**
+**How to push your changes and make a pull request using the command line**
 1. Make a branch on your local machine: ` git branch -b new-branch `
 
 2. Go to github on the web and make a new pull request in your repo.
